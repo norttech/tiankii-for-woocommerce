@@ -4,7 +4,7 @@ Tags: payment, gateway, woocommerce, bitcoin, lightning
 Requires at least: 6.4.0
 Tested up to: 6.5.2
 Requires PHP: 7.2
-Stable tag: 1.0.4
+Stable tag: 1.1.2
 License: MIT
 License URI: https://mit-license.org/
 
@@ -61,6 +61,9 @@ This plugin integrates seamlessly with your WooCommerce Checkout, providing a fa
 = 1.1.1 =
 * Languages file updated
 
+= 1.1.2 =
+* Update the API URL
+
 == Upgrade Notice ==
 
 = 1.0.0 =
@@ -86,6 +89,9 @@ Add option to change order status
 
 = 1.1.1 =
 Language file updated with recent changes
+
+= 1.1.2 =
+Update the API URL
 
 == Support ==
 
