@@ -30,3 +30,6 @@ Tiankii Payment Gateway
 
 ## [1.1.2] - 2026-12-24
 * Update the API URL
+
+## [1.1.3] - 2026-12-24
+* Return the buyer to the store after payment on servers without PHP output buffering
