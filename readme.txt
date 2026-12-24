@@ -4,7 +4,7 @@ Tags: payment, gateway, woocommerce, bitcoin, lightning
 Requires at least: 6.4.0
 Tested up to: 6.5.2
 Requires PHP: 7.2
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: MIT
 License URI: https://mit-license.org/
 
@@ -64,6 +64,9 @@ This plugin integrates seamlessly with your WooCommerce Checkout, providing a fa
 = 1.1.2 =
 * Update the API URL
 
+= 1.1.3 =
+* Return the buyer to the store after payment on servers without PHP output buffering
+
 == Upgrade Notice ==
 
 = 1.0.0 =
@@ -92,6 +95,9 @@ Language file updated with recent changes
 
 = 1.1.2 =
 Update the API URL
+
+= 1.1.3 =
+Return the buyer to the store after payment on servers without PHP output buffering
 
 == Support ==
 
