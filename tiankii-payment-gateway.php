@@ -4,7 +4,7 @@
  * Plugin Name: Bitcoin Payments by tiankii⚡️
  * Plugin URI: https://github.com/norttech/tiankii-for-woocommerce
  * Description: The easiest and fastest way to accept Bitcoin payments in your WooCommerce store.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: tiankii
  * Author URI: https://pay.tiankii.com
  * Text Domain: tiankii-payment-gateway
@@ -23,7 +23,7 @@ define(
 );
 
 define( 'TIANKII_API_URL', getenv( 'TIANKII_API_URL' ) ? 
-getenv( 'TIANKII_API_URL' ) : 'https://tk-api-ezsqwhuiaa-uk.a.run.app' );
+getenv( 'TIANKII_API_URL' ) : 'https://api.md.tiankii.com' );
 
 define('TIANKII_PAY_URL', TIANKII_APP_URL);
 define('TIANKII_PAY_CODE', 'woo_commerce');
